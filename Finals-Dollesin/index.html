@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CCDI Visitor Log – Login</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background: url('assets/img/bg-pattern.jpg') center/cover no-repeat fixed;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-wrapper {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background: rgba(255,255,255,0.7);
+            border-radius: 20px;
+            padding: 40px 35px;
+            width: 380px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        .login-wrapper h3 {
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .login-wrapper small {
+            color: #555;
+        }
+
+        .btn-custom {
+            background: #343a40;
+            color: #fff;
+            font-weight: 600;
+            border-radius: 10px;
+        }
+
+        .btn-custom:hover {
+            background: #212529;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="login-wrapper">
+
+    <h3 class="text-center">Welcome Back</h3>
+    <small class="d-block text-center mb-4">CCDI Visitor Logging System</small>
+
+    <form action="login.php" method="POST">
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Username</label>
+            <input type="text" class="form-control form-control-lg" name="username" required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">Password</label>
+            <input type="password" class="form-control form-control-lg" name="password" required>
+        </div>
+
+        <button class="btn btn-custom w-100 py-2 mb-3">Login</button>
+
+        <a href="index.html" class="btn btn-outline-dark w-100 py-2">Reset</a>
+
+    </form>
+
+</div>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
